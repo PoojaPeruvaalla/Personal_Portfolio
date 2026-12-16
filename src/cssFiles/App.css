@@ -1,0 +1,20 @@
+@import '~bootstrap/scss/bootstrap';
+
+:root {
+    --bg-color: #F8FAFC;
+    --text-color: #1E293B;
+    --navbar-bg: #FFFFFF;
+    --card-bg: #FFFFFF;
+    --primary-color: #2563EB;
+    --border-color: #E2E8F0;
+}
+
+/* Dark Theme */
+[data-theme="dark"] {
+    --bg-color: #0F172A;
+    --text-color: #F8FAFC;
+    --navbar-bg: #111827;
+    --card-bg: #1E293B;
+    --primary-color: #60A5FA;
+    --border-color: #334155;
+}

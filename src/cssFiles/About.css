@@ -1,0 +1,124 @@
+#about-Sec {
+    position: relative;
+    min-height: 100vh;
+
+    background-image: var(--bg-img3), var(--bg-img);
+
+    background-repeat: no-repeat, no-repeat;
+
+    background-position: right center, center center;
+
+    background-size: 40% auto, cover;
+
+    display: flex;
+    align-items: center;
+
+    overflow: hidden;
+
+    padding: 50px 8%;
+}
+
+#about {
+    min-height: 500px;
+    width: 700px;
+    max-width: 65%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 30px;
+}
+
+#about h1 {
+    font-size: clamp(45px, 6vw, 80px);
+    font-weight: 700;
+    color: var(--text-color);
+}
+
+#about p {
+    font-size: clamp(18px, 2.2vw, 30px);
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+@media screen and (max-width: 1024px) {
+
+    #about-Sec {
+        padding: 50px 6%;
+        background-size: 45% auto, cover;
+    }
+
+    #about {
+        max-width: 65%;
+        min-height: 400px;
+    }
+
+    #about h1 {
+        font-size: 55px;
+    }
+
+    #about p {
+        font-size: 23px;
+    }
+
+}
+@media screen and (max-width: 768px) {
+
+    #about-Sec {
+        min-height: 90vh;
+        padding: 40px 6%;
+
+        background-size: 55% auto, cover;
+        background-position: right bottom, center center;
+
+        align-items: flex-start;
+        justify-content: center;
+    }
+
+    #about {
+        width: 100%;
+        max-width: 100%;
+        min-height: 350px;
+
+        justify-content: center;
+        gap: 20px;
+    }
+
+    #about h1 {
+        font-size: 45px;
+    }
+
+    #about p {
+        font-size: 20px;
+    }
+
+}
+@media screen and (max-width: 480px) {
+
+    #about-Sec {
+        min-height: 85vh;
+
+        padding: 30px 20px;
+
+        background-size: 75% auto, cover;
+        background-position: right bottom, center center;
+    }
+
+    #about {
+        width: 100%;
+        max-width: 100%;
+        min-height: 300px;
+
+        gap: 15px;
+    }
+
+    #about h1 {
+        font-size: 36px;
+    }
+
+    #about p {
+        font-size: 17px;
+        line-height: 1.6;
+    }
+
+}

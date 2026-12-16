@@ -1,0 +1,200 @@
+@import '../src/cssFiles/Navbar.css' ;
+@import '../src/cssFiles/About.css';
+@import '../src/cssFiles/Home.css';
+@import '../src/cssFiles/Skills.css';
+@import '../src/cssFiles/Project.css';
+@import '../src/cssFiles/Education.css';
+@import '../src/cssFiles/Contact.css';
+@import "tailwindcss";
+
+
+/* =================================
+   LIGHT THEME (WHITE BACKGROUND)
+================================= */
+
+:root {
+
+    /* Background Colors */
+    --bg-color: #F8FAFF;
+    --bg-secondary: #EFF6FF;
+    --bg-tertiary: #DBEAFE;
+
+    /* Text Colors */
+    --text-color: #0B1B3A;
+    --text-secondary: #334155;
+    --text-muted: #64748B;
+
+    /* Navbar */
+    --navbar-bg: rgba(255, 255, 255, 0.90);
+
+    /* Cards */
+    --card-bg: #FFFFFF;
+    --card-hover: #EFF6FF;
+
+    /* Primary Colors */
+    --primary-color: #0878F9;
+    --secondary-color: #00BFFF;
+    --accent-color: #6366F1;
+
+    /* Borders */
+    --border-color: #D6E4FF;
+    --border-hover: #60A5FA;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(
+        135deg,
+        #0878F9,
+        #00BFFF
+    );
+
+    --gradient-secondary: linear-gradient(
+        135deg,
+        #2563EB,
+        #6366F1
+    );
+
+    --gradient-bg: linear-gradient(
+        135deg,
+        #F8FAFF,
+        #EAF3FF,
+        #FFFFFF
+    );
+
+    --gradient-text: linear-gradient(
+        90deg,
+        #0878F9,
+        #00BFFF,
+        #6366F1
+    );
+
+    --gradient-card: linear-gradient(
+        145deg,
+        #FFFFFF,
+        #EFF6FF
+    );
+
+    /* Shadows */
+    --shadow: 0 4px 15px rgba(37, 99, 235, 0.10);
+
+    --shadow-hover: 0 8px 25px rgba(37, 99, 235, 0.20);
+
+    --glow: 0 0 20px rgba(0, 119, 255, 0.20);
+
+    /* Buttons */
+    --button-bg: linear-gradient(
+        90deg,
+        #0878F9,
+        #2563EB
+    );
+
+    --button-text: #FFFFFF;
+
+    /* Icons */
+    --icon-color: #0878F9;
+
+    /* Images */
+    --bg-img: url('/src/assets/Screenshot 2026-12-12 142829.png');
+    --bg-img2: url('/src/assets/bg2.png');
+    --bg-img3: url('/src/assets/bg-white-laptop.png');
+    --bg-img4: url('/src/assets/bg-white3.png');
+    --passport: url('/src/assets/passphoto.png');
+}
+
+
+/* =================================
+   DARK THEME (BLACK BACKGROUND)
+================================= */
+
+[data-theme="dark"] {
+
+    /* Background Colors */
+    --bg-color: #030712;
+    --bg-secondary: #08152B;
+    --bg-tertiary: #0F2345;
+
+    /* Text Colors */
+    --text-color: #F8FAFC;
+    --text-secondary: #CBD5E1;
+    --text-muted: #94A3B8;
+
+    /* Navbar */
+    --navbar-bg: rgba(3, 7, 18, 0.92);
+
+    /* Cards */
+    --card-bg: #0B1930;
+    --card-hover: #102747;
+
+    /* Primary Colors */
+    --primary-color: #1685FF;
+    --secondary-color: #00C8FF;
+    --accent-color: #8B5CF6;
+
+    /* Borders */
+    --border-color: #183B70;
+    --border-hover: #1685FF;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(
+        135deg,
+        #0066FF,
+        #00C8FF
+    );
+
+    --gradient-secondary: linear-gradient(
+        135deg,
+        #2563EB,
+        #8B5CF6
+    );
+
+    --gradient-bg: linear-gradient(
+        135deg,
+        #030712,
+        #08152B,
+        #020617
+    );
+
+    --gradient-text: linear-gradient(
+        90deg,
+        #1685FF,
+        #00C8FF,
+        #818CF8
+    );
+
+    --gradient-card: linear-gradient(
+        145deg,
+        #0B1930,
+        #102747
+    );
+
+    /* Shadows */
+    --shadow: 0 4px 15px rgba(0, 102, 255, 0.15);
+
+    --shadow-hover: 0 8px 30px rgba(0, 119, 255, 0.25);
+
+    --glow: 0 0 25px rgba(0, 153, 255, 0.35);
+
+    /* Buttons */
+    --button-bg: linear-gradient(
+        90deg,
+        #0066FF,
+        #2563EB
+    );
+
+    --button-text: #FFFFFF;
+
+    /* Icons */
+    --icon-color: #00BFFF;
+
+    /* Images */
+    --bg-img: url('/src/assets/bgblack.png');
+    --bg-img2: url('/src/assets/bgblack2.png');
+    --bg-img3: url('/src/assets/bg-black1laptop.png');
+    --bg-img4: url('/src/assets/bgblack3.png');
+    --passport: url('/src/assets/passphoto-black.png');
+}
+
+*{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}

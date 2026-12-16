@@ -1,0 +1,123 @@
+#skill {
+    min-height: 100vh;
+    padding: 80px 10%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 50px;
+    background-image: var(--bg-img2);
+    background-size: cover;
+}
+
+#skill > h1 {
+    font-size: 65px;
+    font-weight: 800;
+    color: var(--primary-color);
+}
+
+.skill-container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.skill-card {
+    padding: 30px;
+    border: 1px solid var(--border-color);
+    border-radius: 15px;
+    background: var(--bg-color);
+    box-shadow: var(--shadow);
+    transition: 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-hover)
+}
+
+.skill-card h2 {
+    font-size: 25px;
+    margin-bottom: 25px;
+    color: var(--secondary-color);
+    font-weight: 600;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill-item {
+    padding: 10px 18px;
+    border-radius: 8px;
+    background: var(--bg-secondary);
+    color: var(--primary-color);
+    font-weight: 600;
+    border: 1px solid #bfdbfe;
+}
+
+.skill-item:hover {
+    background: var(--border-hover);
+    color: var(--bg-color);
+}
+@media (max-width: 767px) {
+    #skill {
+        padding: 50px 5%;
+        gap: 30px;
+    }
+
+    #skill > h1 {
+        font-size: 38px;
+        text-align: center;
+    }
+
+    .skill-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .skill-card {
+        padding: 22px;
+    }
+
+    .skill-card h2 {
+        font-size: 20px;
+        margin-bottom: 18px;
+    }
+
+    .skill-list {
+        gap: 10px;
+    }
+
+    .skill-item {
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+    #skill {
+        padding: 40px 18px;
+        gap: 25px;
+    }
+
+    #skill > h1 {
+        font-size: 32px;
+    }
+
+    .skill-card {
+        padding: 18px;
+    }
+
+    .skill-card h2 {
+        font-size: 18px;
+    }
+
+    .skill-item {
+        padding: 7px 10px;
+        font-size: 12px;
+    }
+}
