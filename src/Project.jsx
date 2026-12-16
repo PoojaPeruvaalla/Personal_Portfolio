@@ -19,7 +19,7 @@ const Project = () => {
         "A responsive portfolio showcasing my skills, projects and education.",
       technologies: ["React", "JavaScript", "CSS", "Tailwind CSS"],
       github: "https://github.com/PoojaPeruvaalla/Personal_Portfolio",
-      live: "",
+      live: "https://poojaperuvaalla.netlify.app/",
       category: "Frontend Development",
     },
     {
