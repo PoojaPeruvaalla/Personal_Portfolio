@@ -2,7 +2,7 @@ import GitHubIcon from '@mui/icons-material/GitHub';
 import EmailIcon from '@mui/icons-material/Email';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
 import { Link } from 'react-router';
-import resume from '../src/assets/Pooja-Resume .pdf'
+import resume from '../src/assets/PoojaResume(5) .pdf'
 
 const Home = () => {
   return (
