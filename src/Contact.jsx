@@ -15,8 +15,8 @@ const Contact = () => {
             id: 1,
             icon: "📧",
             title: "Email",
-            value: "your-email@gmail.com",
-            link: "mailto:your-email@gmail.com"
+            value: "poojaperuvaalla@gmail.com",
+            link: "mailto:poojaperuvaalla@gmail.com"
         },
         {
             id: 2,
